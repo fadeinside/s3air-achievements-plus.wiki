@@ -18,7 +18,7 @@ Depending on whether your mod is made specifically for Achievements Plus, which 
 
 # Path 1:
 
-## How can I get the Coins value?
+## How to load Coins data?
 
 Use `achievementsplus.sharedMemory.coinsSaved` or `u32[0x851300]`. This is the define/address where the stored Coins value from Persistent data is stored. Achievements Plus has already loaded this data to Shared Memory, so no action is required on your part in this direction.
 
@@ -28,7 +28,7 @@ u64 tempValue0 = stringformat("I'm have %d Coins.", achievementsplus.sharedMemor
 debugLog(tempValue0)
 ```
 
-## How do I withdraw a certain Coins value?
+## How do withdraw a certain Coins value?
 
 Use the ready-made in Achievements Plus function `AchievementsPlus.RewardsManager.paidCoins(u32 value)`.
 
@@ -44,7 +44,7 @@ This withdraw 10 Coins from the Shared Memory value, and store it in Persistent 
 
 # Path 2:
 
-## How can I get the Coins value?
+## How to load Coins data?
 
 Since your mod should work without the need for constantly active Achievements Plus, you will need to load the saved data from Persistent Data into Shared Memory yourself.
 
@@ -77,7 +77,7 @@ u64 tempValue0 = stringformat("I'm have %d Coins.", myAwesomeMod.sharedMemory.co
 debugLog(tempValue0)
 ```
 
-## How do I withdraw a certain Coins value?
+## How do withdraw a certain Coins value?
 
 You will need to add one function to your mod, to simplify the work and avoid some errors. Use your new `defines` here.
 
