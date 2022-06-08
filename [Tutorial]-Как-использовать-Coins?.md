@@ -55,7 +55,7 @@ define u32 myAwesomeMod.sharedMemory.coinsAddress	= 0x851300	// Это адре�
 define u32 myAwesomeMod.sharedMemory.coinsSaved	= u32[myAwesomeMod.sharedMemory.coinsAddress] 
 ```
 
-Теперь давайте загрузим сохраненое значение Coins из Persistent data:
+Теперь давайте загрузим сохраненое значение Coins из Persistent data в Shared Memory:
 
 ```
 //@ Function taken from sonic3air_dev/scripts/standalone/enginecallbacks.lemon
@@ -96,7 +96,7 @@ function void myAwesomeMod.RewardsManager.paidCoins(u32 value)
 		return
 	}
 	
-	achievementsplus.sharedMemory.coinsSaved -= value
+	myAwesomeMod.sharedMemory.coinsSaved -= value
 	System.savePersistentData(myAwesomeMod.sharedMemory.coinsAddress, "AchievementsPlus_CoinsSaved", 0x04)
 }
 ```
