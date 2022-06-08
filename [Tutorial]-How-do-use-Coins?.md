@@ -95,7 +95,7 @@ function void myAwesomeMod.RewardsManager.paidCoins(u32 value)
 		return
 	}
 	
-	achievementsplus.sharedMemory.coinsSaved -= value
+	myAwesomeMod.sharedMemory.coinsSaved -= value
 	System.savePersistentData(myAwesomeMod.sharedMemory.coinsAddress, "AchievementsPlus_CoinsSaved", 0x04)
 }
 ```
