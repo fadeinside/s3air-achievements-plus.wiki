@@ -1,4 +1,4 @@
-## Synopsis
+# Synopsis
 
 * What are Coins and how do I get it?
 * How can I get the Coins value?
@@ -9,14 +9,14 @@
 
 Coins is a reward currency inspired by the Sonic Origins game collection for completing achievements. You get them with a range of 5 Coins to 50 Coins depending on the achievement rating.
 
-# Two Paths
+# Two ways
 
 Depending on whether your mod is made specifically for Achievements Plus, which is a necessary dependency, or whether your mod should work without it, there are 2 different ways to work with data.
 
 1. If your mod is specifically maded for use with Achievements Plus, then you won't need to create new script function.
 2. If your mod should work independently of Achievements Plus.
 
-# Path 1:
+# Way 1:
 
 ## How to load Coins data?
 
@@ -42,7 +42,7 @@ if (control.pad1.pressed & CONTROL_START)
 
 This withdraw 10 Coins from the Shared Memory value, and store it in Persistent Data. Make sure you use this function correctly and in the right place, otherwise you risk yourself and the rest of your mod users losing their Coins forever.
 
-# Path 2:
+# Way 2:
 
 ## How to load Coins data?
 
