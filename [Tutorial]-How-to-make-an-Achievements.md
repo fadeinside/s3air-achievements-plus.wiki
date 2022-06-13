@@ -259,6 +259,8 @@ function void EntryFunctions.competitionMode()
 
 # 4. Conclusion
 
+We have just finished the work on creating custom achievements. Now use your mod in priority relative to *Achievements Plus*.
+
 As you can see, everything is quite simple, and everything works at the level of logical thinking, and does not require any special knowledge in scripting *Sonic 3 A.I.R*.
 
 You can [download the mod](https://drive.google.com/drive/folders/1ssv-R26EURbaUX1C_xc53wkQEiCK_VBo) from this tutorial so that you can see how it works and looks in the script itself.
