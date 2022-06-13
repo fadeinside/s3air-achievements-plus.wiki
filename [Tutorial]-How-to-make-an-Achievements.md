@@ -1,11 +1,11 @@
 # Synopsis:
 
-1. [Preparation](#preparation)  
+1. [Preparation](#Preparation)  
   1.1. [Definition of achievements](#definition-of-achievements)  
   1.2. [Achievements content](#achievements-content)
 2. [Render achievements in the list](#render-achievements-in-the-list)
 3. [Completion of the achievements](#completion-of-the-achievements)
-4. [Conclusion](#conclusion)
+4. [Conclusion](#Conclusion)
 
 # 1. Preparation
 
