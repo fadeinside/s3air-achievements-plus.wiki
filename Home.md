@@ -1,4 +1,4 @@
-<img src="https://github.com/fadeinside/s3air-achievements-plus/blob/main/icon.png" align="left" />
+<img src="https://github.com/fadeinside/s3air-achievements-plus/blob/main/icon.png" align="right" />
 
 ## Achievements Plus
 
