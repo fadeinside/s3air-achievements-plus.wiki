@@ -1,7 +1,5 @@
 <img src="https://github.com/fadeinside/s3air-achievements-plus/blob/main/icon.png" align="right" />
 
-## Achievements Plus
-
 New achievements to complete, Rewards for completing, and, Your achievements made by the Community. Dilute your gray days in the game with a new experience of exploring achievements!
 
 ## Wiki's:
